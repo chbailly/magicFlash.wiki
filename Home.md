@@ -13,4 +13,5 @@
 # clean flash image
 [[clean_result.jpg]]
 
-
+# shadow image (part in red)
+[[shadows.jpg]]
